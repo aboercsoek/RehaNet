@@ -8,7 +8,7 @@ The application is built following modern and established architectural principl
 
   * **Domain-Driven Design (DDD)**: The application's structure is strongly oriented towards DDD principles.
 
-      * [cite\_start]**Bounded Contexts**: The software is divided into clearly defined business domains such as **User Management**, **Library Management**, and **Whiteboard Collaboration**[cite: 1, 2]. [cite\_start]This is reflected directly in the solution's folder structure[cite: 1, 2].
+      * **Bounded Contexts**: The software is divided into clearly defined business domains such as **User Management**, **Library Management**, and **Whiteboard Collaboration**. This is reflected directly in the solution's folder structure.
       * **Layered Structure**: The project follows a clear separation into Domain, Application, Infrastructure, and Presentation layers.
 
   * **Event-Driven Architecture (EDA)**: The system utilizes an event-driven approach to achieve loose coupling between modules. This enhances maintainability and testability, as changes in one module do not directly impact others.
@@ -62,25 +62,25 @@ The repository is organized into a clean, modular structure that reflects the ar
 
   * `RehaNet.Solution/`
       * `src/`: Contains the main source code for the application.
-          * [cite\_start]`1.Core/`: Includes the domain logic (`Domain`) and application services (`Application`) for each module, as well as the `SharedKernel`[cite: 1].
-          * [cite\_start]`2.Infrastructure/`: Contains implementations for persistence, identity, caching, and other external services for both shared infrastructure and individual modules[cite: 2, 3, 4].
-          * [cite\_start]`3.ApplicationServices/`: Holds the Web API projects, including an API Gateway and module-specific API endpoints[cite: 3, 5].
-          * [cite\_start]`4.Presentation/`: Contains the main Blazor UI host and shared or module-specific Blazor component libraries[cite: 5, 6].
+          * 1.Core: Includes the domain logic (`Domain`) and application services (`Application`) for each module, as well as the `SharedKernel`.
+          * 2.Infrastructure: Contains implementations for persistence, identity, caching, and other external services for both shared infrastructure and individual modules.
+          * 3.ApplicationServices: Holds the Web API projects, including an API Gateway and module-specific API endpoints.
+          * 4.Presentation: Contains the main Blazor UI host and shared or module-specific Blazor component libraries.
       * `tests/`: A comprehensive suite of testing projects.
 
 ## Comprehensive Testing Strategy
 
 The project emphasizes a high level of quality through a multi-layered testing strategy.
 
-  * [cite\_start]**Unit Tests**: Isolated tests for components across all layers[cite: 7, 8, 9, 10, 11, 12, 13].
-  * [cite\_start]**Integration Tests**: Tests for component integration within layers, such as database integration [cite: 14][cite\_start], application service integration [cite: 16][cite\_start], and cross-module interactions[cite: 17, 18].
-  * [cite\_start]**End-to-End (E2E) Tests**: Workflow tests simulating complete user journeys and scenarios[cite: 19, 20].
+  * **Unit Tests**: Isolated tests for components across all layers.
+  * **Integration Tests**: Tests for component integration within layers, such as database integration, application service integration, and cross-module interactions.
+  * **End-to-End (E2E) Tests**: Workflow tests simulating complete user journeys and scenarios.
   * **Specialized Tests**:
-      * [cite\_start]**Performance Tests**: Including load and stress testing[cite: 20, 21].
-      * [cite\_start]**Accessibility Tests**: For WCAG compliance[cite: 21].
+      * **Performance Tests**: Including load and stress testing.
+      * **Accessibility Tests**: For WCAG compliance.
   * **Test Support**:
-      * [cite\_start]**Test Utilities**: Shared infrastructure and helpers for testing[cite: 22, 23].
-      * [cite\_start]**Test Data**: A dedicated project for managing test data, fixtures, and database seeding scripts[cite: 24, 25, 26, 27].
+      * **Test Utilities**: Shared infrastructure and helpers for testing.
+      * **Test Data**: A dedicated project for managing test data, fixtures, and database seeding scripts.
 
 ## Getting Started
 
